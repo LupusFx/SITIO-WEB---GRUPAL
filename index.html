@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quinua Gold Export | Premium Andean Grain Supplier</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,700;1,700&display=swap');
+
+        :root {
+            --gold: #D4AF37;
+            --dark-gold: #B8860B;
+            --deep-black: #080808;
+            --accent-green: #27ae60;
+        }
+
+        body {
+            font-family: 'Outfit', sans-serif;
+            background-color: #ffffff;
+            color: #1a1a1a;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3 { font-family: 'Playfair Display', serif; }
+
+        .bg-dark-premium { background-color: var(--deep-black); }
+        
+        .nav-blur {
+            backdrop-filter: blur(15px);
+            background-color: rgba(8, 8, 8, 0.9);
+        }
+
+        .gold-gradient {
+            background: linear-gradient(135deg, #D4AF37 0%, #F1C40F 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Estilos del Carrusel */
+        .carousel-container {
+            position: relative;
+            width: 100%;
+            height: 500px;
+            border-radius: 2.5rem;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(0,0,0,0.6);
+        }
+        .carousel-slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1.2s cubic-bezier(0.4, 0, 0.2, 1);
+            background-size: cover;
+            background-position: center;
+        }
+        .carousel-slide.active { opacity: 1; }
+
+        .product-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            border: 1px solid #eee;
+        }
+        .product-card:hover {
+            transform: translateY(-15px);
+            border-color: var(--gold);
+        }
+
+        .btn-whatsapp {
+            background-color: #25D366;
+            color: white;
+            transition: all 0.3s ease;
+        }
+        .btn-whatsapp:hover {
+            background-color: #128C7E;
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navegación -->
+    <header class="fixed w-full z-50 nav-blur border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-3">
+                <div class="w-12 h-12 bg-white flex items-center justify-center rounded-lg shadow-lg">
+                    <i class="fas fa-seedling text-[#D4AF37] text-2xl"></i>
+                </div>
+                <div class="leading-none">
+                    <span class="text-white font-extrabold text-xl tracking-tighter block uppercase">Quinua <span class="text-[#D4AF37]">Gold</span></span>
+                    <span class="text-[10px] text-gray-400 font-bold tracking-[0.3em] uppercase">Exportación Premium</span>
+                </div>
+            </div>
+            
+            <nav class="hidden lg:flex gap-10 items-center text-xs font-bold text-white uppercase tracking-widest">
+                <a href="#inicio" class="hover:text-[#D4AF37] transition">Inicio</a>
+                <a href="#catalogo" class="hover:text-[#D4AF37] transition">Productos</a>
+                <a href="#certificaciones" class="hover:text-[#D4AF37] transition">Calidad</a>
+                <a href="#contacto" class="bg-[#D4AF37] text-black px-6 py-3 rounded-full hover:bg-white transition font-black">Cotizar Lote</a>
+            </nav>
+
+            <a href="https://wa.me/51982511403" target="_blank" class="lg:hidden text-[#25D366] text-2xl">
+                <i class="fab fa-whatsapp"></i>
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section con Carrusel Actualizado -->
+    <section id="inicio" class="bg-dark-premium min-h-screen flex items-center pt-24 pb-12 px-6">
+        <div class="container mx-auto grid lg:grid-cols-2 gap-16 items-center">
+            <div class="text-white space-y-8 order-2 lg:order-1">
+                <div class="inline-flex items-center gap-2 bg-white/5 border border-white/10 px-4 py-2 rounded-full">
+                    <img src="https://flagcdn.com/w20/pe.png" alt="Perú" class="rounded-sm">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gray-300">Origen Altiplano Peruano</span>
+                </div>
+                <h1 class="text-5xl md:text-7xl font-bold leading-tight">
+                    Pureza Ancestral, <span class="gold-gradient italic">Calidad</span> Global.
+                </h1>
+                <p class="text-lg text-gray-400 max-w-lg leading-relaxed">
+                    Suministramos las variedades más selectas de quinua peruana. Procesamiento industrial de alta precisión para los mercados más exigentes del mundo.
+                </p>
+                <div class="flex flex-wrap gap-4 pt-6">
+                    <a href="#catalogo" class="bg-[#D4AF37] text-black px-10 py-5 rounded-2xl font-black text-lg hover:bg-white transition flex items-center gap-3">
+                        Catálogo Gold <i class="fas fa-arrow-right text-sm"></i>
+                    </a>
+                    <a href="#contacto" class="border border-white/20 text-white px-10 py-5 rounded-2xl font-black text-lg hover:bg-white/10 transition flex items-center gap-3">
+                        WhatsApp <i class="fab fa-whatsapp text-[#25D366]"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Carrusel con nuevas imágenes -->
+            <div class="order-1 lg:order-2">
+                <div class="carousel-container border-4 border-white/5">
+                    <!-- Imagen 1: Quinua Roja -->
+                    <div class="carousel-slide active" style="background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/e2/Quinua.JPG');">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-10 left-10 text-white">
+                            <span class="bg-[#D4AF37] text-black text-[10px] font-black px-3 py-1 rounded mb-2 inline-block uppercase">Variedad Premium</span>
+                            <p class="font-bold text-3xl">Quinua Roja</p>
+                            <p class="text-gray-300 text-sm">Textura firme y color intenso</p>
+                        </div>
+                    </div>
+                    <!-- Imagen 2: Quinua Negra -->
+                    <div class="carousel-slide" style="background-image: url('https://goldlandperu.com/assets/images/product1-33.jpg');">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-10 left-10 text-white">
+                            <span class="bg-black text-[#D4AF37] border border-[#D4AF37] text-[10px] font-black px-3 py-1 rounded mb-2 inline-block uppercase">Orgánica</span>
+                            <p class="font-bold text-3xl">Quinua Negra</p>
+                            <p class="text-gray-300 text-sm">Sabor terroso y alto en antioxidantes</p>
+                        </div>
+                    </div>
+                    <!-- Imagen 3: Quinua Blanca -->
+                    <div class="carousel-slide" style="background-image: url('https://portal.andina.pe/EDPfotografia/Thumbnail/2013/07/16/000214039W.jpg');">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div>
+                        <div class="absolute bottom-10 left-10 text-white">
+                            <span class="bg-white text-black text-[10px] font-black px-3 py-1 rounded mb-2 inline-block uppercase">Clásica Real</span>
+                            <p class="font-bold text-3xl">Quinua Blanca</p>
+                            <p class="text-gray-300 text-sm">La suavidad tradicional del Altiplano</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catálogo de Productos -->
+    <section id="catalogo" class="py-32 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-20">
+                <h2 class="text-5xl text-[#080808] mb-6">Nuestra Selección</h2>
+                <div class="h-1.5 w-24 bg-[#D4AF37] mx-auto mb-6"></div>
+                <p class="text-gray-500 text-lg">Granos seleccionados electrónicamente para garantizar 99.9% de pureza.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-3 gap-12">
+                <!-- Blanca -->
+                <div class="product-card bg-white rounded-[2.5rem] overflow-hidden shadow-xl">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://portal.andina.pe/EDPfotografia/Thumbnail/2013/07/16/000214039W.jpg" class="w-full h-full object-cover" alt="Quinua Blanca">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-3xl font-bold text-gray-900 mb-4">Quinua Blanca Real</h3>
+                        <p class="text-gray-500 mb-8 text-sm">Grano grande, escarificado y lavado. Ideal para exportación masiva.</p>
+                        <button onclick="openModal('Quinua Blanca Real')" class="w-full border-2 border-gray-100 py-3 rounded-xl font-bold text-gray-600 hover:border-[#D4AF37] hover:text-[#D4AF37] transition">Ficha Técnica</button>
+                    </div>
+                </div>
+
+                <!-- Roja -->
+                <div class="product-card bg-white rounded-[2.5rem] overflow-hidden shadow-xl">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Quinua.JPG" class="w-full h-full object-cover" alt="Quinua Roja">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-3xl font-bold text-gray-900 mb-4">Quinua Roja Intensa</h3>
+                        <p class="text-gray-500 mb-8 text-sm">Mantiene su estructura después de la cocción. Calidad gourmet.</p>
+                        <button onclick="openModal('Quinua Roja Intensa')" class="w-full border-2 border-gray-100 py-3 rounded-xl font-bold text-gray-600 hover:border-[#D4AF37] hover:text-[#D4AF37] transition">Ficha Técnica</button>
+                    </div>
+                </div>
+
+                <!-- Negra -->
+                <div class="product-card bg-white rounded-[2.5rem] overflow-hidden shadow-xl">
+                    <div class="h-80 overflow-hidden relative">
+                        <img src="https://goldlandperu.com/assets/images/product1-33.jpg" class="w-full h-full object-cover" alt="Quinua Negra">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-3xl font-bold text-gray-900 mb-4">Quinua Negra Esencial</h3>
+                        <p class="text-gray-500 mb-8 text-sm">Variedad silvestre domesticada con el mayor nivel de antocianinas.</p>
+                        <button onclick="openModal('Quinua Negra Esencial')" class="w-full border-2 border-gray-100 py-3 rounded-xl font-bold text-gray-600 hover:border-[#D4AF37] hover:text-[#D4AF37] transition">Ficha Técnica</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificaciones -->
+    <section id="certificaciones" class="py-24 bg-dark-premium text-white">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-2xl font-bold mb-16 uppercase tracking-[0.4em] text-[#D4AF37]">Certificaciones de Exportación</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12 opacity-80">
+                <div class="flex flex-col items-center"><i class="fas fa-check-circle text-4xl mb-4 text-[#D4AF37]"></i><span class="text-xs font-bold tracking-widest">USDA ORGANIC</span></div>
+                <div class="flex flex-col items-center"><i class="fas fa-seedling text-4xl mb-4 text-[#D4AF37]"></i><span class="text-xs font-bold tracking-widest">EU ORGANIC</span></div>
+                <div class="flex flex-col items-center"><i class="fas fa-microscope text-4xl mb-4 text-[#D4AF37]"></i><span class="text-xs font-bold tracking-widest">HACCP CERTIFIED</span></div>
+                <div class="flex flex-col items-center"><i class="fas fa-box text-4xl mb-4 text-[#D4AF37]"></i><span class="text-xs font-bold tracking-widest">SENASA</span></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacto -->
+    <section id="contacto" class="py-32 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto bg-gray-50 rounded-[3rem] p-8 md:p-16 border border-gray-100 shadow-2xl relative">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">Cotización Directa</h2>
+                    <p class="text-gray-500">Envíenos sus requerimientos de volumen y puerto de destino.</p>
+                </div>
+                
+                <form onsubmit="sendToWhatsApp(event)" class="grid md:grid-cols-2 gap-8">
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-black uppercase text-gray-400 tracking-widest ml-1">Empresa</label>
+                        <input id="form-name" type="text" required class="w-full bg-white rounded-2xl px-6 py-4 outline-none border border-transparent focus:border-[#D4AF37]">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-black uppercase text-gray-400 tracking-widest ml-1">Variedad</label>
+                        <select id="form-product" class="w-full bg-white rounded-2xl px-6 py-4 outline-none border border-transparent focus:border-[#D4AF37]">
+                            <option>Quinua Blanca</option>
+                            <option>Quinua Roja</option>
+                            <option>Quinua Negra</option>
+                            <option>Mix Tricolor</option>
+                        </select>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-black uppercase text-gray-400 tracking-widest ml-1">Toneladas Métricas</label>
+                        <input id="form-volume" type="number" placeholder="Mínimo 5 TN" required class="w-full bg-white rounded-2xl px-6 py-4 outline-none border border-transparent focus:border-[#D4AF37]">
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-[10px] font-black uppercase text-gray-400 tracking-widest ml-1">Puerto Destino</label>
+                        <input id="form-port" type="text" placeholder="Ej: Shanghai, NJ, Barcelona" required class="w-full bg-white rounded-2xl px-6 py-4 outline-none border border-transparent focus:border-[#D4AF37]">
+                    </div>
+                    <div class="md:col-span-2 text-center pt-8">
+                        <button type="submit" class="bg-[#25D366] text-white px-16 py-6 rounded-2xl font-black text-xl hover:shadow-2xl transition transform hover:-translate-y-1 flex items-center justify-center gap-4 mx-auto w-full md:w-auto shadow-lg shadow-green-200">
+                            <i class="fab fa-whatsapp text-2xl"></i> SOLICITAR COTIZACIÓN
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-premium text-white py-20 border-t border-white/5">
+        <div class="container mx-auto px-6 grid md:grid-cols-3 gap-12 items-center text-center md:text-left">
+            <div>
+                <span class="text-2xl font-black tracking-tighter uppercase italic">QUINUA <span class="text-[#D4AF37]">GOLD</span></span>
+            </div>
+            <div class="flex justify-center gap-10 text-gray-500">
+                <a href="#" class="hover:text-[#D4AF37] transition"><i class="fab fa-linkedin text-2xl"></i></a>
+                <a href="#" class="hover:text-[#D4AF37] transition"><i class="fab fa-instagram text-2xl"></i></a>
+            </div>
+            <div class="text-[10px] text-gray-500 md:text-right uppercase tracking-[0.2em]">
+                <p>© 2024 Quinua Gold Export S.A.C.</p>
+                <p class="mt-2 text-[#D4AF37]">Pureza de los Andes para el Mundo</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Técnico -->
+    <div id="tech-modal" class="hidden fixed inset-0 z-[100] bg-black/95 flex items-center justify-center p-6 backdrop-blur-md">
+        <div class="bg-white rounded-[2.5rem] max-w-md w-full p-10 relative">
+            <button onclick="closeModal()" class="absolute top-8 right-8 text-3xl text-gray-300 hover:text-black">&times;</button>
+            <h3 id="modal-title" class="text-2xl font-bold text-gray-900 mb-8">Ficha Técnica FOB/CIF</h3>
+            <div class="space-y-4">
+                <div class="flex justify-between border-b pb-2"><span class="text-gray-400">Pureza:</span><span class="font-bold">99.9% Sortex</span></div>
+                <div class="flex justify-between border-b pb-2"><span class="text-gray-400">Humedad:</span><span class="font-bold">Máx. 12%</span></div>
+                <div class="flex justify-between border-b pb-2"><span class="text-gray-400">Saponina:</span><span class="font-bold">Negativo</span></div>
+                <div class="flex justify-between border-b pb-2"><span class="text-gray-400">Calibre:</span><span class="font-bold">1.8 - 2.2 mm</span></div>
+            </div>
+            <button onclick="closeModal()" class="w-full mt-10 bg-gray-900 text-white py-4 rounded-2xl font-black">CERRAR</button>
+        </div>
+    </div>
+
+    <script>
+        // Lógica del Carrusel
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        
+        function nextSlide() {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (currentSlide + 1) % slides.length;
+            slides[currentSlide].classList.add('active');
+        }
+        setInterval(nextSlide, 5000);
+
+        function openModal(title) {
+            document.getElementById('modal-title').innerText = title;
+            document.getElementById('tech-modal').classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+        function closeModal() {
+            document.getElementById('tech-modal').classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        function sendToWhatsApp(e) {
+            e.preventDefault();
+            const name = document.getElementById('form-name').value;
+            const product = document.getElementById('form-product').value;
+            const volume = document.getElementById('form-volume').value;
+            const port = document.getElementById('form-port').value;
+            
+            const message = `*SOLICITUD DE COTIZACIÓN QUINUA GOLD*%0A%0A*Cliente:* ${encodeURIComponent(name)}%0A*Producto:* ${encodeURIComponent(product)}%0A*Volumen:* ${encodeURIComponent(volume)} TN%0A*Puerto Destino:* ${encodeURIComponent(port)}`;
+            
+            const waUrl = `https://wa.me/51982511403?text=${message}`;
+            window.open(waUrl, '_blank');
+        }
+
+        window.onclick = function(event) {
+            const modal = document.getElementById('tech-modal');
+            if (event.target == modal) closeModal();
+        }
+    </script>
+</body>
+</html>
